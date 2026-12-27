@@ -1,6 +1,6 @@
 # RZCode Agent Skills 使用指南
 
-本仓库汇总 RZCode 在 SkillPay 上架的 Agent Skills，包括软著材料生成与检查、AIGC 风险处理、网页功能截图和网页流程自动化。各技能可以独立使用，也可以按需要组合。
+本仓库汇总 RZCode 在 SkillPay 上架的 Agent Skills，包括软件开发方案生成与项目开发、软著材料生成与检查、AIGC 风险处理、网页功能截图和网页流程自动化。各技能可以独立使用，也可以按需要组合。
 
 ## 技能列表
 
@@ -11,6 +11,7 @@
 | `rzcode-deaigc` | 根据 AIGC 预检结果处理源代码风险项，重新生成文档并复检 | [查看](rzcode-deaigc-README.md) |
 | `rzcode-web-screenshots` | 为软著使用手册截取网页功能图片，并可生成已配图的新手册 | [查看](rzcode-web-screenshots-README.md) |
 | `page-flow` | 录制、回放、修改网页操作流程，并编译为可运行的脚本 | [查看](page-flow-README.md) |
+| `rzcode-instr-gen` | 梳理软件创意、生成开发指导文件，并驱动项目开发、进度检查和交付质检 | [查看](rzcode-instr-gen-README.md) |
 
 ## 购买与安装
 
